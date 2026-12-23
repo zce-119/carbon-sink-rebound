@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>碳汇与回弹 · 科普</title>
+<meta name="description" content="能源回弹与碳汇交易科普：能效提高为什么可能让能耗增加？森林、草原、湿地如何变成可交易的碳信用？">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-glow bg-glow-1"></div>
+<div class="bg-glow bg-glow-2"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">
+    <span class="logo-mark">碳</span>
+    <span>碳汇与回弹</span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#two-books">两本账</a>
+    <a href="#rebound">能源回弹</a>
+    <a href="#channels">渠道</a>
+    <a href="#simulator">模拟器</a>
+    <a href="#sink">碳汇交易</a>
+    <a href="#market">计算器</a>
+    <a href="#faq">误区</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="打开菜单">☰</button>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <p class="eyebrow">科普 · 能源回弹 · 碳汇交易</p>
+      <h1>省下来的碳，<br>真的<span class="grad">留下来了吗</span>？</h1>
+      <p class="hero-sub">能效提高，可能让能源需求反弹；森林、草原、湿地，可以吸收并交易碳。看懂碳中和的两本账。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#simulator">算算能源回弹</a>
+        <a class="btn ghost" href="#sink">了解碳汇交易</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <strong class="count" data-count="1.5" data-decimals="1">0</strong><span class="unit">℃</span>
+          <small>《巴黎协定》温控目标之一</small>
+        </div>
+        <div>
+          <strong class="count" data-count="2060" data-decimals="0">0</strong>
+          <small>中国碳中和目标年份</small>
+        </div>
+        <div>
+          <strong class="count" data-count="1" data-decimals="0">0</strong><span class="unit">吨</span>
+          <small>1 吨 CO₂e = 1 个碳信用（基本单位）</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="orbit">
+        <div class="orbit-ring"></div>
+        <div class="orbit-ring orbit-ring-2"></div>
+        <div class="orbit-core">
+          <span class="core-label">碳中和</span>
+          <span class="core-sub">NET ZERO</span>
+        </div>
+        <div class="orbit-item item-1">能效 ↑</div>
+        <div class="orbit-item item-2">回弹 ?</div>
+        <div class="orbit-item item-3">碳汇 +</div>
+        <div class="orbit-dot dot-1"></div>
+        <div class="orbit-dot dot-2"></div>
+      </div>
+      <div class="hero-tag tag-a">能源回弹</div>
+      <div class="hero-tag tag-b">碳汇交易</div>
+    </div>
+  </section>
+
+  <!-- 01 TWO BOOKS -->
+  <section class="section" id="two-books">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">01 · 碳中和的两本账</span>
+        <h2>一本是<span class="grad">少排</span>，一本是<span class="grad">多吸</span></h2>
+        <p class="lead">碳中和不是只靠“省”，也不是只靠“种”。能源回弹影响第一本账，碳汇交易影响第二本账——两本账要一起算。</p>
+      </div>
+
+      <div class="book-grid">
+        <article class="book-card reveal">
+          <span class="book-badge">第一本账 · 少排</span>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>提高能效，减少排放</h3>
+          <p>让每一度电、每一吨煤做更多的事。但如果效率提高让能源服务变便宜、需求增加，预期节能就会被打折扣——这就是<strong>能源回弹</strong>。</p>
+          <div class="chips">
+            <span>节能</span><span>能效</span><span>回弹</span>
+          </div>
+          <a class="book-link" href="#rebound">看能源回弹 →</a>
+        </article>
+
+        <article class="book-card sink reveal">
+          <span class="book-badge">第二本账 · 多吸</span>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-9-1 12-5 16-9 16z"/><path d="M4 20c3-3 6-5 10-7"/></svg>
+          </div>
+          <h3>保护生态，增加碳汇</h3>
+          <p>森林、草原、湿地吸收并储存 CO₂，形成碳汇。通过碳汇交易，生态系统的“吸碳服务”可以变成可测量、可交易的价值。</p>
+          <div class="chips">
+            <span>森林碳汇</span><span>草原碳汇</span><span>湿地碳汇</span>
+          </div>
+          <a class="book-link" href="#sink">看碳汇交易 →</a>
+        </article>
+      </div>
+
+      <div class="formula reveal">净排放 ≈ 实际排放 − 碳汇（及其他移除）</div>
+      <p class="formula-note reveal">当净排放降到“0”，就是碳中和。能源回弹让“实际排放”降得没那么快；碳汇为“难减的排放”兜底，但不能替代减排。</p>
+    </div>
+  </section>
+
+  <!-- 02 REBOUND -->
+  <section class="section section-alt" id="rebound">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 · 能源回弹</span>
+        <h2>效率提高，为什么能耗<span class="grad">反而增加</span>？</h2>
+        <p class="lead">因为效率提高降低了单位服务的能源成本，需求会作出反应。回弹不是“效率没用”，而是提醒我们：不能只看单位能耗，还要看总需求。</p>
+      </div>
+
+      <div class="phenomenon-grid">
+        <div class="reveal">
+          <h3>先看一笔“能源账单”</h3>
+          <p>假设某企业原来的能耗是 100 个单位。能效提高 10%，本来应该节能 10 个单位。</p>
+          <p>但如果成本下降让需求增长 15%，总能耗反而升到 103.5 个单位，比原来还高。</p>
+
+          <div class="formula">
+            <span>能源回弹</span> = 预期节能量 − 实际节能量
+          </div>
+
+          <div class="mini-grid">
+            <div class="mini-card">
+              <strong>杰文斯悖论</strong>
+              <span>1865 年，杰文斯发现：蒸汽机效率提高，英国的煤炭消耗反而增加。</span>
+            </div>
+            <div class="mini-card">
+              <strong>回弹效应</strong>
+              <span>效率提高带来的“预期节约”，被需求扩张抵消了一部分。</span>
+            </div>
+            <div class="mini-card">
+              <strong>三种结果</strong>
+              <span>回弹率 &lt;100%：部分回弹；=100%：完全回弹；&gt;100%：逆火。</span>
+            </div>
+          </div>
+
+          <div class="note">
+            <strong>回弹的是能源，不一定是碳。</strong> 如果新增能源来自风光水核，碳回弹可能很小；如果来自煤电，就会带来额外排放。
+          </div>
+        </div>
+
+        <div class="bill reveal">
+          <div class="bill-head">
+            <span class="bill-title">一笔能源账单</span>
+            <span class="badge">示意</span>
+          </div>
+          <div class="bill-row">
+            <span>基准能耗</span>
+            <strong>100.0</strong>
+          </div>
+          <div class="bill-row">
+            <span>能效 +10% → 预期能耗</span>
+            <strong class="neg">90.0</strong>
+          </div>
+          <div class="bill-row">
+            <span>需求 +15% → 实际能耗</span>
+            <strong class="pos">103.5</strong>
+          </div>
+          <div class="bill-row total">
+            <span>能源回弹（实际 − 预期）</span>
+            <strong class="amber">13.5</strong>
+          </div>
+          <div class="bill-row total">
+            <span>回弹率（回弹 ÷ 预期节能）</span>
+            <strong class="amber">135%</strong>
+          </div>
+          <p class="bill-note">实际能耗高于基准，这就是“逆火”（backfire）。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 CHANNELS -->
+  <section class="section" id="channels">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">03 · 回弹从哪里来</span>
+        <h2>三条渠道，省下的能源<span class="grad">又用回去</span></h2>
+        <p class="lead">能源回弹不只有一种。它可能发生在直接需求上，也可能通过“省下来的钱”和“经济结构”传导。点击查看每一条。</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist">
+        <button class="tab-btn active" data-tab="direct" role="tab" aria-selected="true">① 直接回弹</button>
+        <button class="tab-btn" data-tab="indirect" role="tab" aria-selected="false">② 间接回弹</button>
+        <button class="tab-btn" data-tab="structural" role="tab" aria-selected="false">③ 结构回弹</button>
+      </div>
+
+      <div class="tab-panel active" id="direct">
+        <div class="chain">
+          <span>能效提高</span><i class="arrow">→</i>
+          <span>单位服务成本下降</span><i class="arrow">→</i>
+          <span>服务价格下降</span><i class="arrow">→</i>
+          <span>需求增加</span><i class="arrow">→</i>
+          <span>能源使用增加</span>
+        </div>
+        <p>效率提高让同样的服务更便宜，需求随之增加。比如空调更省电，家庭可能开得更久、温度调得更低；LED 更省电，照明可能更亮、更普及。如果需求增长快于能效提升，总能耗反而上升。</p>
+        <div class="fact">直接回弹最直观：同样的服务，变得更便宜了。</div>
+      </div>
+
+      <div class="tab-panel" id="indirect">
+        <div class="chain">
+          <span>能效提高</span><i class="arrow">→</i>
+          <span>实际收入 / 成本节省</span><i class="arrow">→</i>
+          <span>其他消费或投资增加</span><i class="arrow">→</i>
+          <span>其他部门能源使用增加</span>
+        </div>
+        <p>省下来的电费或生产成本，可能被用于买更多东西、扩大生产、增加投资，这些活动也需要能源。比如节能省下的钱买了家电、去旅游，或者企业用省下的成本扩产——能源使用就会在其他地方增加。</p>
+        <div class="fact">间接回弹看的是“省下来的钱去了哪里”。</div>
+      </div>
+
+      <div class="tab-panel" id="structural">
+        <div class="chain">
+          <span>能源效率提高</span><i class="arrow">→</i>
+          <span>能源密集型产品相对便宜</span><i class="arrow">→</i>
+          <span>高耗能部门扩张</span><i class="arrow">→</i>
+          <span>经济结构变化</span><i class="arrow">→</i>
+          <span>总能源使用增加</span>
+        </div>
+        <p>能效提高可能让某些高耗能产品变得更有竞争力，从而扩大市场规模；也可能带来新的能源密集型活动。比如制冷效率提高让空调更普及，制冷用电总量反而上升。</p>
+        <div class="fact">结构回弹看的是“经济结构是不是变重了”。</div>
+      </div>
+
+      <div class="note reveal">
+        <strong>回弹不是“效率无用”。</strong> 它只是说明：只看单位能耗，不看总需求，就会高估节能潜力。
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 SIMULATOR -->
+  <section class="section section-alt" id="simulator">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">04 · 动手算一算</span>
+        <h2>能效提高 10%，<span class="grad">能耗会降多少？</span></h2>
+        <p class="lead">拖动滑块，看“预期节能”如何被“需求增长”吃掉。这是一个简化示意，不是真实预测。</p>
+      </div>
+
+      <div class="sim reveal">
+        <div class="sim-controls card">
+          <div class="control">
+            <div class="control-head">
+              <label for="eff">能效提升</label>
+              <output id="effOut" for="eff">10%</output>
+            </div>
+            <input type="range" id="eff" min="0" max="30" step="1" value="10">
+            <p class="control-hint">技术、设备、管理让单位服务的能耗下降。</p>
+          </div>
+
+          <div class="control">
+            <div class="control-head">
+              <label for="demand">需求增长</label>
+              <output id="demandOut" for="demand">15%</output>
+            </div>
+            <input type="range" id="demand" min="0" max="80" step="0.1" value="15">
+            <p class="control-hint">效率提高、成本下降后，能源服务需求增加的比例。</p>
+          </div>
+
+          <div class="sim-formula">回弹率 = 回弹量 ÷ 预期节能量</div>
+
+          <div class="presets">
+            <span>试试：</span>
+            <button class="preset" data-eff="10" data-demand="0">无回弹</button>
+            <button class="preset" data-eff="20" data-demand="10">部分回弹</button>
+            <button class="preset" data-eff="20" data-demand="25">完全回弹</button>
+            <button class="preset" data-eff="10" data-demand="20">逆火</button>
+            <button class="preset" data-eff="10" data-demand="15">重置</button>
+          </div>
+          <p class="sim-note">预设参数仅作示例，不代表具体行业数据。</p>
+        </div>
+
+        <div class="sim-results card">
+          <div class="stats-3">
+            <div class="stat">
+              <span class="label">预期节能</span>
+              <strong class="value" id="expSaving">10.0</strong>
+            </div>
+            <div class="stat">
+              <span class="label">实际节能</span>
+              <strong class="value" id="actSaving">-3.5</strong>
+            </div>
+            <div class="stat rebound">
+              <span class="label">回弹量</span>
+              <strong class="value" id="reboundAmt">13.5</strong>
+            </div>
+          </div>
+
+          <div class="status-pill" id="statusPill"><span id="statusText">逆火：总能耗高于基准</span></div>
+
+          <div class="bars" aria-label="基准、预期、实际能耗对比">
+            <div class="bar-wrap">
+              <span class="bar-value" id="barBaseVal">100.0</span>
+              <div class="bar base" id="barBase" style="height:62%"></div>
+              <span class="bar-label">基准能耗</span>
+            </div>
+            <div class="bar-wrap">
+              <span class="bar-value" id="barExpectedVal">90.0</span>
+              <div class="bar expected" id="barExpected" style="height:56%"></div>
+              <span class="bar-label">预期能耗</span>
+            </div>
+            <div class="bar-wrap">
+              <span class="bar-value" id="barActualVal">103.5</span>
+              <div class="bar actual" id="barActual" style="height:65%"></div>
+              <span class="bar-label">实际能耗</span>
+            </div>
+          </div>
+
+          <div class="rate-box">
+            <div>
+              <span class="rate-label">回弹率</span>
+              <small>预期节能中被抵消的比例</small>
+            </div>
+            <strong id="reboundRate">135%</strong>
+          </div>
+
+          <p class="sim-note">简化示意：基准能耗 = 100；只考虑直接回弹与需求增长；未考虑间接回弹、结构变化、能源结构差异。真实研究需要更完整的能源经济模型。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 CARBON SINK TRADING -->
+  <section class="section" id="sink">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">05 · 碳汇交易</span>
+        <h2>把“吸收的碳”，<span class="grad">变成可交易的价值</span></h2>
+        <p class="lead">碳汇交易不是“卖空气”：它交易的是经过测量、核证、登记的碳汇量。1 吨 CO₂e = 1 个碳信用。</p>
+      </div>
+
+      <div class="split">
+        <div class="panel reveal">
+          <span class="eyebrow">先弄懂</span>
+          <h3>什么是碳汇？</h3>
+          <p>森林、草原、湿地、海洋等生态系统，从大气中吸收并储存 CO₂ 的过程和能力。碳汇可以来自“新增的树”，也可以来自“保住的碳”。</p>
+          <div class="chips">
+            <span>吸收 CO₂</span><span>储存碳</span><span>生态系统服务</span>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <span class="eyebrow">再弄懂</span>
+          <h3>什么是碳汇交易？</h3>
+          <p>项目业主把经核证的碳汇量（碳信用）出售给有抵消需求的企业或政府。它通常属于碳市场中的“抵消”机制，不是把碳排放权本身拿来卖。</p>
+          <div class="chips">
+            <span>碳信用</span><span>抵消机制</span><span>强制 / 自愿市场</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="note reveal">
+        <strong>配额 ≠ 碳信用。</strong> 配额是政府给控排企业的排放额度；碳信用是项目产生的减排或移除量。碳汇交易通常对应“碳信用”，用于抵消一定比例的排放，不能替代企业自身减排。
+      </div>
+
+      <h3 class="subhead reveal">碳汇不只一种</h3>
+      <div class="sink-types">
+        <article class="card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-7"/><path d="M7 15h10l-5-8-5 8z"/><path d="M5 8h14l-7-6-7 6z"/></svg>
+          </div>
+          <h3>森林碳汇</h3>
+          <p>树木生长吸收 CO₂；木制品、枯落物和森林土壤也能储碳。</p>
+          <span class="tag">内蒙古：大兴安岭森林</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2-5-6-5 0 3 2 5 6 5z"/><path d="M3 21h18"/></svg>
+          </div>
+          <h3>草原碳汇</h3>
+          <p>草原植物和土壤储碳。内蒙古草原面积大，但方法学、监测和交易机制仍在完善。</p>
+          <span class="tag">内蒙古：草原碳汇探索</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c2 2 4 2 6 0s4-2 6 0 4 2 6 0"/><path d="M3 21c2 2 4 2 6 0s4-2 6 0 4 2 6 0"/><path d="M7 14V4"/><path d="M7 8c-2 1-3 3-3 5"/><path d="M7 10c2 1 3 3 3 5"/></svg>
+          </div>
+          <h3>湿地碳汇</h3>
+          <p>湿地土壤长期积水、缺氧，能积累大量有机碳；泥炭地尤其重要。</p>
+          <span class="tag">内蒙古：湖泊与湿地</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0 4 2 6 0"/><path d="M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0 4 2 6 0"/><path d="M2 21c2-2 4-2 6 0s4 2 6 0 4-2 6 0 4 2 6 0"/></svg>
+          </div>
+          <h3>海洋碳汇（蓝碳）</h3>
+          <p>红树林、海草床、盐沼等吸收并储存碳。内蒙古不临海，但蓝碳是全国碳汇体系的重要部分。</p>
+          <span class="tag">海岸带生态</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18"/><path d="M3 12h18"/><path d="M3 17h18"/><path d="M7 7v10"/><path d="M17 7v10"/></svg>
+          </div>
+          <h3>土壤碳汇</h3>
+          <p>保护性耕作、有机肥、减少翻耕、合理放牧，可以增加土壤有机碳。</p>
+          <span class="tag">农业与草原管理</span>
+        </article>
+      </div>
+
+      <h3 class="subhead reveal">一份可信的碳信用，要过五关</h3>
+      <div class="criteria-grid">
+        <div class="criterion reveal">
+          <span>01</span>
+          <h4>额外性</h4>
+          <p>没有这个项目，这些碳汇就不会发生。</p>
+        </div>
+        <div class="criterion reveal">
+          <span>02</span>
+          <h4>可测量、可核查</h4>
+          <p>按方法学监测、报告、核算，接受第三方核查。</p>
+        </div>
+        <div class="criterion reveal">
+          <span>03</span>
+          <h4>永久性</h4>
+          <p>碳要“存得住”；火灾、病虫害、采伐都可能让碳汇逆转。</p>
+        </div>
+        <div class="criterion reveal">
+          <span>04</span>
+          <h4>避免泄漏</h4>
+          <p>不能把排放或毁林推到项目边界之外。</p>
+        </div>
+        <div class="criterion reveal">
+          <span>05</span>
+          <h4>避免重复计算</h4>
+          <p>同一份碳汇只能被使用一次，用后注销。</p>
+        </div>
+      </div>
+
+      <div class="note reveal">
+        <strong>碳汇不是无限提款机。</strong> 它受生态规模、永久性和生态阈值约束；森林可能被火烧、被砍伐，碳汇也可能“得而复失”。
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 MARKET: STEPS + CALCULATOR -->
+  <section class="section section-alt" id="market">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">06 · 一笔碳汇交易怎么完成</span>
+        <h2>从一片森林、一片草原，<span class="grad">到一份碳信用</span></h2>
+        <p class="lead">碳汇交易有一条很长的链条，不是“有树就能卖”。每一步都需要方法学、数据和制度支撑。</p>
+      </div>
+
+      <div class="calc-grid">
+        <div class="steps reveal">
+          <div class="step-list">
+          <div class="step">
+            <span class="step-num">1</span>
+            <div>
+              <h3>选项目、确权属</h3>
+              <p>确定项目边界、土地权属和碳汇类型；权属不清，交易无从谈起。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <div>
+              <h3>定基线、证额外</h3>
+              <p>证明项目带来的碳汇是“额外的”——没有项目，就没有这些碳汇。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <div>
+              <h3>监测、报告、核算</h3>
+              <p>按认可的方法学测量面积、生长量、土壤碳等，计算碳汇量。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">4</span>
+            <div>
+              <h3>第三方审定与核查</h3>
+              <p>独立机构审核项目设计、基线、监测数据和碳汇量，确保真实可信。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">5</span>
+            <div>
+              <h3>登记、交易、注销</h3>
+              <p>在注册登记系统登记碳信用；出售后用于履约或自愿抵消，并注销以防重复使用。</p>
+            </div>
+          </div>
+          </div>
+          <div class="note">
+            <strong>成本不能忽略。</strong> 项目开发、监测、核查都需要投入；不是所有碳汇都能达到可交易标准。
+          </div>
+        </div>
+
+        <div class="sim-results card reveal">
+          <div class="bill-head">
+            <span class="bill-title">碳汇收益小算盘</span>
+            <span class="badge">示意</span>
+          </div>
+
+          <div class="control">
+            <div class="control-head">
+              <label for="sinkType">碳汇类型</label>
+              <output id="typeOut" for="sinkType">森林碳汇</output>
+            </div>
+            <select id="sinkType">
+              <option value="forest" data-rate="6">森林碳汇</option>
+              <option value="grass" data-rate="1.5">草原碳汇</option>
+              <option value="wetland" data-rate="2.5">湿地碳汇</option>
+            </select>
+          </div>
+
+          <div class="control">
+            <div class="control-head">
+              <label for="area">面积</label>
+              <output id="areaOut" for="area">1,000 公顷</output>
+            </div>
+            <input type="range" id="area" min="10" max="10000" step="10" value="1000">
+          </div>
+
+          <div class="control">
+            <div class="control-head">
+              <label for="rate">固碳速率</label>
+              <output id="rateOut" for="rate">6.0 吨/公顷·年</output>
+            </div>
+            <input type="range" id="rate" min="0.5" max="10" step="0.5" value="6">
+          </div>
+
+          <div class="control">
+            <div class="control-head">
+              <label for="price">碳价</label>
+              <output id="priceOut" for="price">80 元/吨</output>
+            </div>
+            <input type="range" id="price" min="20" max="200" step="5" value="80">
+          </div>
+
+          <div class="stats-2">
+            <div class="stat">
+              <span class="label">年固碳量</span>
+              <strong class="value" id="sinkAmount">6,000</strong>
+              <small>吨 CO₂e / 年</small>
+            </div>
+            <div class="stat rebound">
+              <span class="label">理论年收益</span>
+              <strong class="value" id="sinkRevenue">48.0</strong>
+              <small>万元 / 年</small>
+            </div>
+          </div>
+
+          <p class="sim-note">简化示意：年固碳量 = 面积 × 固碳速率；理论年收益 = 年固碳量 × 碳价。未扣除开发、监测、核查成本；未考虑项目合格性、签发比例、价格波动和永久性风险。具体以方法学和最新政策为准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 RELATIONSHIP -->
+  <section class="section" id="relationship">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">07 · 两本账怎么一起算</span>
+        <h2>减排<span class="grad">优先</span>，增汇<span class="grad">兜底</span></h2>
+        <p class="lead">能源回弹提醒我们：别把“预期节能”当成“实际减排”。碳汇交易提醒我们：增汇有价值，但不是无限提款机。</p>
+      </div>
+
+      <div class="balance-flow reveal">
+        <div class="flow-card">
+          <span class="flow-num">1</span>
+          <h3>能效提升</h3>
+          <p>预期节能量 = 基准能耗 × 能效提升幅度。</p>
+        </div>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <div class="flow-card warn">
+          <span class="flow-num">2</span>
+          <h3>回弹侵蚀</h3>
+          <p>需求增长让实际节能缩水；回弹越高，实际减排越少。</p>
+        </div>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <div class="flow-card">
+          <span class="flow-num">3</span>
+          <h3>碳汇兜底</h3>
+          <p>碳汇抵消失难减的剩余排放，但受规模、永久性和规则约束。</p>
+        </div>
+      </div>
+
+      <div class="cards-3 relationship-cards">
+        <article class="card reveal">
+          <span class="num">01</span>
+          <h3>先看实际减排</h3>
+          <p>评估一项节能政策，不能只看“名义节能”，还要估算回弹后的实际节能，否则会高估减排潜力。</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">02</span>
+          <h3>碳汇要“真额外、真永久”</h3>
+          <p>额外性、MRV、永久性、无泄漏、无重复计算，是碳汇信用的生命线。</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">03</span>
+          <h3>碳汇不能替代减排</h3>
+          <p>碳汇是抵消机制，不是继续多排的许可证。优先减少化石能源使用，再用碳汇处理难减排放。</p>
+        </article>
+      </div>
+
+      <div class="inner-mongolia reveal">
+        <div>
+          <span class="eyebrow">区域视角</span>
+          <h3>内蒙古：能源大区，也是生态大区</h3>
+          <p>草原、森林、湿地碳汇资源丰富；同时，煤炭、电力、高载能产业带来较大排放。探索草原碳汇、林业碳汇与生态补偿，需要把方法学、监测、权属和收益分配一起做好——让生态优势变成可持续的碳资产，而不是一次性的“卖指标”。</p>
+        </div>
+        <div class="chips">
+          <span>草原碳汇</span><span>森林碳汇</span><span>湿地碳汇</span><span>生态补偿</span><span>能源转型</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <span class="eyebrow">08 · 常见误区与问答</span>
+        <h2>别被这几句话<span class="grad">带偏</span></h2>
+      </div>
+
+      <details class="reveal">
+        <summary>误区一：能效提高，能耗一定下降。</summary>
+        <p>不一定。如果需求增长快于能效提升，总能耗可能上升，出现“逆火”。能效提高是好事，但要看总需求，不能只看单位能耗。</p>
+      </details>
+      <details class="reveal">
+        <summary>误区二：回弹率 100%，就说明效率没用。</summary>
+        <p>不是。回弹率 100% 说明预期节能被全部抵消，但同样的能源提供了更多服务。效率仍然有价值，只是总能耗没有下降。</p>
+      </details>
+      <details class="reveal">
+        <summary>误区三：种树就能卖碳汇。</summary>
+        <p>不是。碳汇项目要符合方法学，证明额外性、可测量、可核查、永久性，权属清晰并完成登记备案。不是所有林地、草原都能开发成可交易的碳汇。</p>
+      </details>
+      <details class="reveal">
+        <summary>误区四：买了碳汇，就可以继续多排。</summary>
+        <p>碳汇是抵消机制，不是排放许可证。企业首先要履行自身减排责任，碳汇抵消的比例、可用项目类型也受规则限制。</p>
+      </details>
+      <details class="reveal">
+        <summary>误区五：能源回弹就是碳回弹。</summary>
+        <p>不一定。能源回弹看的是能源用量，碳回弹看的是碳排放。新增能源如果来自非化石能源，碳回弹可能很小；如果来自化石能源，就会带来额外碳排放。</p>
+      </details>
+      <details class="reveal">
+        <summary>CCER 是什么？</summary>
+        <p>CCER 是中国核证自愿减排量（Chinese Certified Emission Reduction）。符合条件的减排或移除项目，按规定的方法学开发和核证后，可以产生 CCER，在规则允许的范围内用于碳市场抵消。具体项目类型、抵消比例和交易规则以主管部门最新发布为准。</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="logo" href="#top"><span class="logo-mark">碳</span><span>碳汇与回弹</span></a>
+      <p>一个关于能源效率、能源回弹与碳汇交易的科普网站。</p>
+    </div>
+    <div>
+      <h4>参考与延伸</h4>
+      <ul>
+        <li>Greening L A, Greene D L, Difiglio C (2000). Energy efficiency and consumption — the rebound effect: a survey. Energy Policy.</li>
+        <li>Jevons W S (1865). The Coal Question.</li>
+        <li>IPCC 关于土地利用、土地利用变化与林业的评估报告。</li>
+        <li>生态环境部、国家发展改革委关于全国碳市场与 CCER 的公开规则文件。</li>
+      </ul>
+    </div>
+    <div>
+      <h4>说明</h4>
+      <p>本网站为科普展示，计算器为简化示意，不构成投资或政策建议；具体交易规则、方法学与项目资格以主管部门最新发布为准。</p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 碳汇与回弹 · 科普</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
